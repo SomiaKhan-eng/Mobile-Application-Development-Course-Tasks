@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#5B8DB8</color>
+    <color name="primary_dark">#44708F</color>
+    <color name="background">#F4F7F6</color>
+    <color name="text_dark">#2E3A44</color>
+    <color name="text_grey">#6B7780</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- pastel status colours -->
+    <color name="applied_bg">#D6E8F5</color>
+    <color name="applied_text">#2F5F85</color>
+    <color name="interview_bg">#FFEFC2</color>
+    <color name="interview_text">#8A6A00</color>
+    <color name="offer_bg">#D5F0DC</color>
+    <color name="offer_text">#2E6B3F</color>
+    <color name="rejected_bg">#F9D8D8</color>
+    <color name="rejected_text">#9A3B3B</color>
+</resources>
