@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Lab 9: Firebase and Glide need Internet access -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="Clarity"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Clarity">
+
+        <!-- Lab 5: Splash screen is the launcher activity -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".SignUpActivity" android:exported="false" />
+        <activity android:name=".QuizActivity" android:exported="false" />
+        <activity android:name=".ResultActivity" android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".AddEditJournalActivity" android:exported="false" />
+        <activity android:name=".JournalDetailActivity" android:exported="false" />
+        <activity android:name=".ExerciseDetailActivity" android:exported="false" />
+        <activity android:name=".SosActivity" android:exported="false" />
+
+    </application>
+</manifest>

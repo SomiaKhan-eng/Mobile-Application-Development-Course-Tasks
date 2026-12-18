@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reusable row of 4 mood buttons (used in Home and Add/Edit Journal) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:weightSum="4">
+
+    <Button
+        android:id="@+id/btnMoodGreat"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_marginEnd="4dp"
+        android:layout_weight="1"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:text="😊\nGreat"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/btnMoodOkay"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginEnd="2dp"
+        android:layout_weight="1"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:text="🙂\nOkay"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/btnMoodLow"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginEnd="2dp"
+        android:layout_weight="1"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:text="😔\nLow"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/btnMoodAnxious"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="4dp"
+        android:layout_weight="1"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:text="😰\nAnxious"
+        android:textSize="12sp" />
+</LinearLayout>

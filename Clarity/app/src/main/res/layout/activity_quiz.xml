@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        style="@style/Text.Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Let's personalise Clarity" />
+
+    <TextView
+        android:id="@+id/tvProgress"
+        style="@style/Text.Body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Question 1 of 6" />
+
+    <ProgressBar
+        android:id="@+id/quizProgress"
+        style="@android:style/Widget.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:max="6"
+        android:progress="1"
+        android:progressTint="@color/sage_dark" />
+
+    <TextView
+        android:id="@+id/tvQuestion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="24dp"
+        android:minHeight="90dp"
+        android:text="Question"
+        android:textColor="@color/text_primary"
+        android:textSize="22sp" />
+
+    <Button
+        android:id="@+id/btnNever"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Never" />
+
+    <Button
+        android:id="@+id/btnSometimes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Sometimes" />
+
+    <Button
+        android:id="@+id/btnOften"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Often" />
+
+    <TextView
+        style="@style/Text.Body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/disclaimer"
+        android:textSize="13sp" />
+</LinearLayout>

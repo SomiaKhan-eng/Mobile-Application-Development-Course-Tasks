@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Clarity</string>
+    <string name="tagline">A calm space for your mind</string>
+    <string name="disclaimer">Clarity is a self-help companion. It is not a medical diagnosis and does not replace a therapist.</string>
+</resources>
